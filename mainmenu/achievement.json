@@ -1,0 +1,125 @@
+{
+"frames": {
+	"achieve1.png": {
+		"frame": {"x":582, "y":0, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve10.png": {
+		"frame": {"x":1132, "y":208, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve2.png": {
+		"frame": {"x":566, "y":351, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve3.png": {
+		"frame": {"x":566, "y":247, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve4.png": {
+		"frame": {"x":1132, "y":104, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve5.png": {
+		"frame": {"x":0, "y":351, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve6.png": {
+		"frame": {"x":566, "y":143, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve7.png": {
+		"frame": {"x":0, "y":247, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve8.png": {
+		"frame": {"x":0, "y":143, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"achieve9.png": {
+		"frame": {"x":1132, "y":312, "w":564, "h":102},
+		"spriteSourceSize": {"x":0,"y":0,"w":564,"h":102},
+		"sourceSize": {"w":564,"h":102}
+	},
+	"button_achieve1.png": {
+		"frame": {"x":1132, "y":416, "w":81, "h":86},
+		"spriteSourceSize": {"x":0,"y":0,"w":81,"h":86},
+		"sourceSize": {"w":81,"h":86}
+	},
+	"button_achieve2.png": {
+		"frame": {"x":1148, "y":0, "w":81, "h":86},
+		"spriteSourceSize": {"x":0,"y":0,"w":81,"h":86},
+		"sourceSize": {"w":81,"h":86}
+	},
+	"icon1.png": {
+		"frame": {"x":1359, "y":0, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon10.png": {
+		"frame": {"x":1279, "y":416, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon2.png": {
+		"frame": {"x":1343, "y":416, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon3.png": {
+		"frame": {"x":1295, "y":0, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon4.png": {
+		"frame": {"x":1423, "y":0, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon5.png": {
+		"frame": {"x":1407, "y":416, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon6.png": {
+		"frame": {"x":1215, "y":416, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon7.png": {
+		"frame": {"x":1231, "y":0, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon8.png": {
+		"frame": {"x":1487, "y":0, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"icon9.png": {
+		"frame": {"x":1471, "y":416, "w":62, "h":57},
+		"spriteSourceSize": {"x":0,"y":0,"w":62,"h":57},
+		"sourceSize": {"w":62,"h":57}
+	},
+	"title.png": {
+		"frame": {"x":0, "y":0, "w":580, "h":141},
+		"spriteSourceSize": {"x":0,"y":0,"w":580,"h":141},
+		"sourceSize": {"w":580,"h":141}
+	}
+
+},
+"meta": {
+	"image": "achievement.png",
+	"size": {"w": 2048, "h": 512},
+	"scale": "1"
+}
+}
